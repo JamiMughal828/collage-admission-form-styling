@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #e6e0e0;
+                margin: 0;
+                padding: 0;
+        }
+
+        form{
+                background-color: #fff;
+                max-width: 800px;
+                margin: auto;
+                padding: 30px;
+                border-radius: 8px;
+                box-shadow: 0 0 rgba(0, 0, 0, 0.2);
+        }
+
+        h1,h2{
+                text-align: center;
+                color: #2e4053;
+                margin-top: 20px;
+                padding-top: 10px;
+        }
+
+        label{
+                color: #1b2631;
+                font-weight: bold;
+                display: block;
+                margin-bottom: 5px;
+                padding-bottom: 5px;
+        }
+
+        input[ type="text"],
+        input[type="date"],
+        input[type="email"],
+        select,
+        textarea{
+                width: 100%;
+                padding:10px;
+                border-radius: 4px;
+                margin: 5px;
+                border: 2px solid #ccc;
+        }
+        
+        textarea{
+                resize: vertical;
+        }
+
+        button{
+                margin: 10px;
+                padding: 10px;
+                background-color: rgb(2, 48, 107);
+                color: white;
+                border-radius: 4px;
+                border: none;
+                cursor: pointer;
+        }
+
+        button:hover{
+                background-color: rgb(0, 20, 46);
+        }
+
+    </style>
+</head>
+<body>
+        <Form>
+    <h1>Collage Admission Form</h1>
+    <h2>Personal Information</h2>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your Name">
+<br>
+<br>
+        <label>Fathr Name:</label>
+        <input type="text" placeholder="Enter Your Father Name">
+<br>
+<br>
+        <label>Date Of Birth:</label>
+        <input type="Date">
+<br>
+<br>
+        <label>CNIC / B-Form Number:</label>
+        <input type="text" placeholder="Enter CNIC or B-Form">
+<br>
+<br>
+        <label>Gender:</label>
+        <input type="radio">Male
+        <input type="radio">Female
+<br>
+<br>
+        <label>Adress:</label>
+        <br>
+        <textarea cols="50" rows="5"></textarea>
+<br>
+<br>
+        <label>City:</label>
+        <Select>
+            <Option>Enter Your City</Option>
+            <Option>Karachi</Option>
+            <Option>Islamabad</Option>
+            <Option>Lahore</Option>
+            <Option>Balochistan</Option>
+            <Option>Multan</Option>
+        </Select>
+<br>
+<br>
+        <label>Phone Number:</label>
+        <input type="text" placeholder="03XXXXXXXXX">
+        
+<br>
+<br>
+        <label>Email:</label>
+        <input type="Email" placeholder="Enter Your Email">
+<hr>
+        <h2>Acadimic Information</h2>
+        <label>Last Qulificatio:</label>
+        <select>
+            <option>Enter Your Qulificatio</option>
+            <option>Matric</option>
+        </select>
+<br>
+<br>
+        <label>Passing Year:</label>
+        <select>
+            <option>Enter Your Passing Year</option>
+            <option>2020</option>
+            <option>2021</option>
+            <option>2022</option>
+            <option>2023</option>
+            <option>2024</option>
+            <option>2025</option>
+        </select>
+<br>
+<br>
+        <label>Percentage / Grade:</label>
+        <select>
+            <option>Enter Your Percentage or Grade</option>
+            <option>A+</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+            <option>D</option>
+        </select>
+<hr>
+        <h2>Course Selection</h2>
+        <label>Select Course:</label>
+        <select>
+            <option>Select Your Course</option>
+            <option>Computer Science</option>
+            <option>Pre-Medical</option>
+            <option>Pre-Engineering</option>
+            <option>Commerce</option>
+            <option>Arts</option>
+            <option>Gernal Science</option>
+        </select>
+<br>
+<br>
+        <label>Shift:</label>
+        <input type="radio">Morning
+        <input type="radio">Evening
+<hr>
+        <H2>Upload Documents:</H2>
+        <label>CNIC / B-Form:</label>
+        <button>Choose File</button> No File Choosen
+<br>
+<br>
+        <label>Matric Certificate:</label>
+        <button>Choose File</button> No File Choosen
+<br>
+<br>
+        <label>Pasport Size Photo:</label>
+        <button>Choose File</button> No File Choosen
+<br>
+<br>
+<hr>
+        <label>Comments (Optional):</label>
+        <br>
+        <textarea cols="50" rows="5"></textarea>
+<br>
+<br>
+        <button>Submit</button>
+    </Form>
+</body>
+</html>
